@@ -88,8 +88,8 @@ return array(
         'factories' => array(
             'my_awesome_filter' => function($sm) {
                 return new \Assetic\Filter\LessFilter(
-                    '/home/rwoverdijk/bin/node',
-                    array('/home/rwoverdijk/bin/node_modules')
+                    '/home/wshafer/bin/node',
+                    array('/home/wshafer/bin/node_modules')
                 );
             },
         ),
