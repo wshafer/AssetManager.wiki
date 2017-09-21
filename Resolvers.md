@@ -8,11 +8,12 @@ Resolving to assets has been made very simple. It can be made more powerful by a
 
 ## Resolver types
 There are several resolver types available for you to use. I've listed all of them, because every single one of them has its own benefits. Before going into details explaining them one by one, here's a list of resolvers and their resolver_config keys (resolvername - keyname):
-* MapResolver              - map
-* CollectionResolver       - collections
-* PrioritizedPathsResolver - prioritized_paths
-* PathStackResolver        - paths
-* AliasPathStackResolver   - namespaced paths
+* MapResolver               - map
+* PrivateCollectionResolver - private_collections
+* CollectionResolver        - collections
+* PrioritizedPathsResolver  - prioritized_paths
+* PathStackResolver         - paths
+* AliasPathStackResolver    - aliases
 
 **Mini legend:** *The numbers behind the resolver types are priorities. The highest priority gets checked first. For the simplicity of reading, I've written the sections from highest to lowest.*
 
