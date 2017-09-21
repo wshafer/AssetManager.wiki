@@ -16,7 +16,7 @@ There are several resolver types available for you to use. I've listed all of th
 
 **Mini legend:** *The numbers behind the resolver types are priorities. The highest priority gets checked first. For the simplicity of reading, I've written the sections from highest to lowest.*
 
-### MapResolver : 3000
+### MapResolver : 3500
 The map resolver is probably the easiest one to explain. This is simply a key => value array, mapping request paths to files. I'll only give you a small example, as this should suffice:
 ```php
 <?php
@@ -31,7 +31,28 @@ return array(
 );
 ?>
 ```
-### ConcatResolver : 2500
+### ConcatResolver : 3000
+
+### PrivateCollectionResolver : 2500
+The private collection resolver is exactly like the Collection Resolver below.  The one exception is that the individual files are not available to the public (with out additional configuration).
+
+Here's an example of how you would configure a private collection:
+
+```php
+<?php
+return array(
+    'asset_manager' => array(
+        'resolver_configs' => [
+            'private_collections' => [
+                'some-file-collection.js' => [
+                    __DIR__ . '/../public/some-javascript-file.js',
+                    __DIR__ . '/../public/some-other-javascript-file.js',
+                ],
+            ],
+        ],
+    ),
+);
+```
 
 ### CollectionResolver : 2000
 The collection resolver is what brings your assets closer together. Literally, it combines them all into one big file. This has several advantages:
@@ -172,7 +193,7 @@ return array(
 ```
 
 ## Building your own
-This, obviously has to be possible. And it is. You're able to supply a custom Resolver, as long as it implements the [AssetManager\Resolver\ResolverInterface](https://github.com/RWOverdijk/AssetManager/blob/master/src/AssetManager/Resolver/ResolverInterface.php). You'll be able to supply it by creating a service and setting a priority. Here's an example:
+This, obviously has to be possible. And it is. You're able to supply a custom Resolver, as long as it implements the [AssetManager\Resolver\ResolverInterface](https://github.com/wshafer/AssetManager/blob/master/src/AssetManager/Resolver/ResolverInterface.php). You'll be able to supply it by creating a service and setting a priority. Here's an example:
 
 ```php
 <?php
