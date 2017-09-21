@@ -3,7 +3,7 @@ This quick start aims at giving you an idea of what the asset manager is capable
 ***
 
 ## Let's get started
-We will use a standard [ZF2 skeleton application](https://github.com/zendframework/ZendSkeletonApplication) and [Composer](http://getcomposer.org/):
+We will use a standard [ZF skeleton application](https://github.com/zendframework/ZendSkeletonApplication) and [Composer](http://getcomposer.org/):
 
 ```bash
 ~$ git clone git://github.com/zendframework/ZendSkeletonApplication.git
@@ -14,7 +14,7 @@ Cloning into 'ZendSkeletonApplication'...
 ~$ ./composer.phar install
 Loading composer repositories with package information
 Installing dependencies
-  - Installing zendframework/zendframework (2.0.0)
+  - Installing zendframework/zendframework (3.0.0)
     Downloading: 100%
  
 ~$ ./composer.phar require wshafer/assetmanager
